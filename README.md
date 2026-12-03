@@ -17,5 +17,5 @@
 
 ### 📫 Onde me encontrar
 
-* **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/thabyta/)
+* **LinkedIn:** [:/linkedin.com](https://www.linkedin.com/in/thabyta/)
 * **E-mail:** thabytanegri@gmail.com
